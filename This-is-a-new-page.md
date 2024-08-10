@@ -1,1 +1,3 @@
-[Link]("./This-is-a-new-page.md")
+This is a new page
+
+[[home]]
