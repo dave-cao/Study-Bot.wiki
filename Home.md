@@ -1,3 +1,3 @@
 Welcome to the Study-Bot wiki!
 
-How would this work?
+[This is a link]('./This-is-a-new-page.md')
