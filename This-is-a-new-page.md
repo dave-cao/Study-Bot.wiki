@@ -1,1 +1,1 @@
-Hello world
+[Link]("./This-is-a-new-page.md")
